@@ -1,21 +1,18 @@
-<<<<<<< HEAD
-# projeto_favorite_team_estudos
+# 📱 Projeto Favorite Team (Flutter)
 
-A new Flutter project.
+Projeto de estudos em **Flutter** para praticar conceitos básicos do framework.  
+O app simula a criação e seleção de **times favoritos**, servindo como exemplo para aprendizado de:
 
-## Getting Started
+- Estrutura de pastas em Flutter (`screens`, `routes`, `widgets`);
+- Navegação entre telas;
+- Listagem e seleção dinâmica de itens;
+- Gerenciamento simples de estado;
+- Interface utilizando Material Design.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Como executar
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# projeto-team-estudos-flutter
-projeto para estudos cp em flutter
->>>>>>> 8180979fb313c278f44b0e39191ac400f6fd893f
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/eucesar/projeto-team-estudos-flutter.git
